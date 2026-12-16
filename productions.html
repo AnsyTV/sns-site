@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Productions · Serious Not Serious</title>
+<meta name="description" content="Serious Not Serious (SNS) : média de vulgarisation qui mêle actu scientifique et pop culture, et studio de création de contenu scientifique à Strasbourg.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a href="index.html#accueil" class="top-logo" aria-label="Accueil"><img src="assets/logo-sns-transparent.png" alt="SNS"></a>
+  <nav class="top-nav">
+    <a href="index.html#media">Le média</a>
+    <a href="index.html#approche">Approche</a>
+    <a href="productions.html" class="current">Productions</a>
+    <a href="index.html#formats">Formats</a>
+    <a href="index.html#projets">Projets</a>
+    <a href="index.html#equipe">Équipe</a>
+    <a href="index.html#contact" class="btn btn-small">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- PRODUCTIONS (full inventory) -->
+<section id="productions" class="section page-first">
+  <h2 class="title">Productions</h2>
+  <p class="intro">Tout ce que SNS a publié, au même endroit.</p>
+
+  <h3 class="subtitle">Formats longs</h3>
+  <div class="long-grid">
+    <a class="long-card" href="https://www.youtube.com/watch?v=sR2RcuMbrRc" target="_blank" rel="noopener">
+      <img src="https://i.ytimg.com/vi/sR2RcuMbrRc/hqdefault.jpg" alt="" loading="lazy">
+      <div><b>Le Tunnel de Schrödinger #0</b><span>Les extra-terrestres et le Téléthon · live podcast, 2 h 21</span></div>
+    </a>
+    <a class="long-card" href="https://www.youtube.com/watch?v=lO57vxW-5z4" target="_blank" rel="noopener">
+      <img src="https://i.ytimg.com/vi/lO57vxW-5z4/hqdefault.jpg" alt="" loading="lazy">
+      <div><b>Pourquoi aime-t-on la violence ?</b><span>Vidéo storytelling · 5 min</span></div>
+    </a>
+  </div>
+
+  <p class="intro note">Le Tunnel de Schrödinger existe aussi en podcast : <a href="https://open.spotify.com/show/7lrTVxawlmVU80xIxuwtxU" target="_blank" rel="noopener">écouter sur Spotify</a>.</p>
+
+  <h3 class="subtitle">Vidéos courtes</h3>
+  <div class="filters" role="tablist">
+    <button class="filter on" data-cat="all">Tout</button>
+    <button class="filter" data-cat="science">Sciences & actu</button>
+    <button class="filter" data-cat="cine">Cinéma & séries</button>
+    <button class="filter" data-cat="jeux">Jeux vidéo</button>
+  </div>
+  <div id="shorts" class="shorts-grid"></div>
+</section>
+
+<section class="section">
+  <div class="center"><a href="index.html#contact" class="btn">Un projet ? Parlons-en</a></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Serious Not Serious · Strasbourg</span> · <a href="mentions-legales.html">Mentions légales</a>
+</footer>
+
+<script src="assets/shorts.js"></script>
+</body>
+</html>
