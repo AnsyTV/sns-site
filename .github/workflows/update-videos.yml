@@ -2,7 +2,7 @@ name: Update videos
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # every day, 6 h in Paris (winter)
+    - cron: "17 */3 * * *"   # every 3 hours
   workflow_dispatch:       # "Run workflow" button on GitHub
 
 permissions:
