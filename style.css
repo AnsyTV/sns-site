@@ -253,6 +253,7 @@ a:hover { text-decoration: underline; }
   font-size: 54px; font-weight: 700;
 }
 .member h3 { font-size: 24px; font-weight: 700; }
+.member .aka { display: block; font-size: 15px; font-weight: 400; color: var(--muted, #aaa); margin-top: 2px; }
 .member .role { color: var(--violet); font-weight: 700; margin: 4px 0 12px; }
 .member p { color: var(--muted); }
 .member-crew { border: 2px dashed var(--line); background: transparent; }
