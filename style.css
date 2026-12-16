@@ -47,15 +47,15 @@ a:hover { text-decoration: underline; }
   background: var(--violet);
   color: var(--black) !important;
   font-weight: 700;
-  padding: 14px 26px;
+  padding: calc(14px + .09em) 26px calc(14px - .09em);
   border-radius: 999px;
   transition: transform .15s, background .15s;
 }
 .btn:hover { background: var(--white); text-decoration: none; transform: translateY(-2px); }
-.btn-small { padding: 8px 18px; font-size: 14px; }
+.btn-small { padding: calc(8px + .09em) 18px calc(8px - .09em); font-size: 14px; }
 .btn-ghost { background: transparent; color: var(--white) !important; border: 2px solid var(--white); }
 .btn-ghost:hover { background: var(--white); color: var(--black) !important; }
-.btn-big { font-size: clamp(16px, 2.4vw, 22px); padding: 18px 34px; }
+.btn-big { font-size: clamp(16px, 2.4vw, 22px); padding: calc(18px + .09em) 34px calc(18px - .09em); }
 
 /* ---------- hero ---------- */
 .hero {
