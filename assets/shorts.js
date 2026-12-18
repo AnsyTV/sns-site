@@ -1,10 +1,10 @@
 // Every short of the channel: [YouTube id, title, views, category]
 // Category: science | cine | jeux. Add new videos at the top.
 const SHORTS = [
-  ["7xZj_wbjwGw", "Le problème de Drake", 121, "science"],
+  ["7xZj_wbjwGw", "Le problème de Drake", 122, "science"],
   ["ncOtGNJX_o4", "L'équation de Drake", 1369, "science"],
-  ["UFDZsSq7hNg", "Le problème des maladies rares", 734, "science"],
-  ["P-5eV-fneHM", "C'est quoi une maladie rare ?", 1189, "science"],
+  ["UFDZsSq7hNg", "Le problème des maladies rares", 735, "science"],
+  ["P-5eV-fneHM", "C'est quoi une maladie rare ?", 1190, "science"],
   ["FJMhYx3fxdM", "Ça veut dire quoi Téléthon ?", 1124, "science"],
   ["n78gRWhAH6g", "La grande théorie des téléréalités", 1370, "cine"],
   ["dBVoR-oZU_I", "Es-tu un Dark Coper ?", 539, "cine"],
